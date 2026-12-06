@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="estilos.css" type="text/css">
+	</head>
+	<body>
+		<header>
+			<table>
+				<tr>
+					<td> <img src="logo.png"> </td>
+					<td> <h1>Gestión Hospitalaria</h1> </td>
+				</tr>
+			</table>
+		</header>
+		
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="alta.html">Alta</a>
+			<a href="baja.html">Baja</a>
+			<a href="consulta.html">Consulta</a>
+		</nav>
+		
+		<section>
+			<h1>Baja</h1>
+			
+			<form name="formulario" action="baja" method="POST">
+		      	<select id="dni" name="dni">
+		        	<option value="12345678Z">Ana García López</option>
+		        	<option value="00000000T">Luis Martínez Ruiz</option>
+		        	<option value="11111111H">Marta Sánchez Gil</option>
+		        	<option value="87654321X">Pedro Fernández Díaz</option>
+		      	</select> <br>
+
+      			<button type="submit">Submit</button>
+    		</form>
+		</section>
+		
+		<footer>
+			<address>
+       	 		Ángela Torres González. Enviar email a <a href="mailto:angela.torresg@alumnos.upm.es">angela.torresg@alumnos.upm.es</a>
+    		</address>
+    	</footer>
+	</body>
+</html>
